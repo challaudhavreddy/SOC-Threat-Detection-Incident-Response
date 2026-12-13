@@ -1,0 +1,6 @@
+===== SOC SECURITY REPORT =====
+Username: wronguser
+Source IP: ::1
+Failed attempts: 24
+Severity: HIGH
+------------------------------

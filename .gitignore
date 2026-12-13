@@ -1,0 +1,17 @@
+
+# Raw authentication evidence - keep locally
+evidence/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment and secret files
+.env
+.env.*
+*.key
+*.pem
